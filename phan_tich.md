@@ -1,0 +1,3 @@
+- `System.out.println()` không quản lý được cấp độ log như INFO, WARN, ERROR, nên khi lên Production rất khó lọc sự kiện quan trọng và truy vết lỗi.
+- `System.out.println()` thường không ghi đầy đủ metadata cần thiết như thời gian, thread, class, request/user context; khi server restart hoặc log không được thu gom tập trung thì dấu vết xử lý dễ mất.
+- `System.out.println()` và `e.printStackTrace()` không tích hợp tốt với hệ thống logging/monitoring trên Production, khó cấu hình nơi lưu, rotation, format, alert và phân tích lỗi.
